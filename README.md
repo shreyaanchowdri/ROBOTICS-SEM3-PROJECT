@@ -43,7 +43,8 @@ The controller is described as a finite-state machine: it continues checking sen
 - Keeps a software movement history to help recognize repeated paths.
 - Includes manual calibration and diagnostic support.
 
-![Maze Solver project photo](images/project-robot.jpg)
+![Robo War/ Maze Solver project photo](images/project-robot.jpg)
+
 
 **Video:** [Watch the Maze Solver demonstration](<Maze Solver/maze.mp4>)
 
@@ -112,7 +113,6 @@ The report identifies educational demonstrations and experiments with wireless v
 - Adjustable PWM output.
 - A compact, reusable platform with room for future robotics work.
 
-![Robo War project photo](images/project-robot.jpg)
 
 ### Robo War videos
 
