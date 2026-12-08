@@ -6,8 +6,7 @@ This repository is a record of two robots built by **Team 19** for a Semester 3 
 
 ## Contents
 
-- [Autonomous Maze Solver](#autonomous-maze-solver)
-- [Robo War](#robo-war)
+- [Autonomous Maze Solver/Robo War](#robo-war)
 - [Media and repository files](#media-and-repository-files)
 - [Team and project context](#team-and-project-context)
 
