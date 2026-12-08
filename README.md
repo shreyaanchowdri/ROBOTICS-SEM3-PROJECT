@@ -5,6 +5,7 @@ This repository presents two projects developed by Team 19: an autonomous maze-s
 ## Autonomous Maze Solver
 
 The maze-solving project explores autonomous navigation through corridors bounded by black lines on a white surface. The robot senses its surroundings, makes movement decisions, and navigates without continuous human steering. Its navigation approach is designed to respond to boundaries, recover from blocked paths, and reduce unnecessary movement.
+![Robo War/ Maze Solver robot](images/project-robot.jpg)
 
 ### Advantages
 
@@ -18,7 +19,6 @@ The maze-solving project explores autonomous navigation through corridors bounde
 - Can detect possible repeated paths and dead ends.
 - Includes manual calibration and diagnostic support.
 
-![Maze Solver robot](images/project-robot.jpg)
 
 [Watch the Maze Solver demonstration](<Maze Solver/maze.mp4>)
 
@@ -50,7 +50,6 @@ The platform supports robotics demonstrations and experiments with wireless vehi
 
 The project report describes resolving an unstable BTS7960 logic supply by adjusting the buck converter and correcting loose wiring. The motor-driver enable signals also needed correction so the drivers activated properly when armed. Wireless control requires the phone to remain connected to the ESP32 network, which does not provide internet access. Component placement required care to balance the robot and leave room for wiring.
 
-![Robo War robot](images/project-robot.jpg)
 
 ### Video Demonstrations
 
